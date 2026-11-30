@@ -2,7 +2,7 @@
  
 ## สวัสดีครับ ผมนายอภิมงคล จีนประชา (Moss) 👋
  
-![Profile photo](images/profile.png)
+![Profile photo](images/profile.jpg)
  
 ผมเป็นนักศึกษาสาขา Computer Science ที่ Kasetsart University, Sriracha Campus 🎓 ปัจจุบันอยู่ระดับชั้นปีที่4 สนใจการเขียนโปรแกรมเพื่อแก้ปัญหาจริง โดยเฉพาะระบบอัตโนมัติและการวิเคราะห์ข้อมูล
  
